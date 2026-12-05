@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="utf-8">
+        <title>메뉴07</title>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                font-size: 0;
+                font-family: "Lucida Grande", sans-serif;
+            }
+            nav {
+                margin-top: 20px;
+                margin-left: 20px;
+            }
+            .menu {
+                width: 500px;
+                height: 40px;
+                background-color: deepskyblue;
+            }
+            .menu li {
+                display: inline-block;
+                list-style-type: none;
+                width: 120px;
+                height: 35px;
+                padding-top: 5px;
+                text-align: center;
+                vertical-align: top;
+            }
+            .menu li a {
+                font-size: 18px;
+                color: #fff;
+                text-decoration: none;
+            }
+            .submenu {
+                display: none;
+                list-style-type: none;
+                background-color: lightgray;
+                text-align: left;
+            }
+            .submenu li {
+                width: 100px;
+            }
+            .submenu li a {
+                color: blue;
+            }
+            .menu li:hover > ul { /*li에 마우스를 올렸을 때, ul에 변화주기*/
+                display: inline-block;
+                position: relative;
+                width: 500px;
+                left: 10px;
+                top: 10px;
+            }
+            .menu li:hover > ul li a:hover {
+                color: red;
+            }
+            .submenu li:hover > a {
+                margin: 5px 0 0 5px;
+            }
+        </style>
+    </head>
+    <body>
+        <nav>
+            <ul class="menu">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">웹개발</a>
+                    <ul class="submenu">
+                        <li><a href="#">웹디자인</a></li>
+                        <li><a href="#">HTML+CSS</a></li>
+                        <li><a href="#">Javascript</a></li>
+                        <li><a href="#">웹모바일</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">프로필</a></li>
+                <li><a href="#">게시판</a>
+                    <ul class="submenu">
+                        <li><a href="#">Q/A</a></li>
+                        <li><a href="#">방명록</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </body>
+</html>

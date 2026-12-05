@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="utf-8">
+        <title>메뉴01</title>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                font-size: 0;
+                font-family: "Lucida Grande", sans-serif;
+            }
+            .menu {
+                margin-top: 20px;
+                margin-left: 20px;
+            }
+            .menu li {
+                display: inline-block; /*가로로 바꾸기 위해 inline으로 바꿈*/
+                list-style-type: none;
+                
+            }
+            .button { /*.menu li a 와 동일*/ 
+                font-size: 14px;
+                font-family: Arial, Helvetica, sans-serif;
+                text-decoration: none;
+                text-shadow: 0px 1px 1px #999;
+                padding: 8px 20px 10px; /*위=1번, 오른쪽=2번, 아래=3번, 왼쪽=4번*/
+                box-shadow: 0px 1px 2px #666;
+                border-radius: 5px;
+            }
+            .orange {
+                background-image: linear-gradient(to top, #faa51a, #f47a20); /*그라데이션 넣기*/
+                color: #fff;
+                border: 1px solid #da7c0c;
+            }
+            .button:hover {
+                color: red;
+            }
+            .orange:hover {
+                background-image: linear-gradient(to top, #f47a20, #faa51a);
+                color: #fff;
+            }
+            .button:active { /*hover 다음이 active*/
+                color: gold;
+                position: relative;
+                top: 1px;
+            }
+            .orange:active {
+                background-image: linear-gradient(to top, #faa51a, #f47a20);
+            }
+        </style>
+    </head>
+    <body>
+        <nav>
+            <ul class="menu">
+                <li><a href="#" class="button">Home</a></li>
+                <li><a href="#" class="button">Html</a></li>
+                <li><a href="#" class="button">CSS</a></li>
+                <li><a href="#" class="button orange">Javascript</a></li>
+                <li><a href="#" class="button orange">PHP</a></li>
+                <li><a href="#" class="button orange">JSP</a></li>
+            </ul>
+        </nav>
+    </body>
+</html>

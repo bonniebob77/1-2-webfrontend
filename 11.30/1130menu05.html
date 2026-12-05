@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="utf-8">
+        <title>메뉴01</title>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                font-size: 0;
+                font-family: "Lucida Grande", sans-serif;
+            }
+            .menu {
+                margin-top: 20px;
+                margin-left: 20px;
+            }
+            .menu li {
+                display: inline-block; /*가로로 바꾸기 위해 inline으로 바꿈*/
+                list-style-type: none;
+                width: 130px;
+                height: 35px;
+                background-image: linear-gradient(135deg, transparent 30px, skyblue 0);
+                text-align: center;
+                padding-top: 5px; /*원래의 높이를 유지하기 위해선 height에서 padding값을 빼면 됨.*/
+                padding-left: 20px;
+            }
+            .menu li a {
+                font-size: 18px;
+                text-decoration: none;
+                color: #292929;
+                text-shadow: 1px 1px 0px #cccccc;
+            }
+            .menu li:hover {
+                background-image: linear-gradient(135deg, transparent 30px, indigo 0);
+            }
+        </style>
+    </head>
+    <body>
+        <nav>
+            <ul class="menu">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Html</a></li>
+                <li><a href="#">CSS</a></li>
+                <li><a href="#">Javascript</a></li>
+                <li><a href="#">PHP</a></li>
+                <li><a href="#">JSP</a></li>
+            </ul>
+        </nav>
+    </body>
+</html>
