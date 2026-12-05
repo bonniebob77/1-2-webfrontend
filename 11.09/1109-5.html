@@ -1,0 +1,61 @@
+<!DOCTYPE html> <!---->
+<html lang="ko">
+    <head>
+        <meta charset="utf-8">
+        <title>11월 9일 수업</title>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+            }
+            .test::before {
+                content: '안녕하세요. ';
+            }
+            p.test::after {
+                content: " 행복한 하루되세요!!!";
+            }
+            .h1:visited {
+                color: red;
+            }
+            .h2:link {
+                color: green;
+            }
+            .h1:hover {
+                color: gold;
+            }
+            .h1:active {
+                color: blue;
+            }
+            .h2:active {
+                color: black;
+            }
+            .input_name:focus {
+                color: green;
+            }
+            #reading:checked + label {
+                color: red;
+                font-family: bold;
+                text-decoration: underline;
+            }
+            .c_id:disabled, .mybtn1:disabled {
+                background-color: #ccc;
+            }
+            .c_phone:enabled, .mybtn2:enabled {
+                background-color: gold;
+            }
+        </style>
+    </head>
+    <body>
+        <p class="test">김보경입니다.</p>
+        <p><a href="http://www.daum.net" class="h1">다음</a></p>
+        <p><a href="http://www.naver.com" class="h2">네이버</a></p>
+        <form name="signform" mathod="post">
+            <p>이름 : <input type="text" name="username" class="input_name"></p>
+            <p><input type="checkbox" name="hobby" id="reading"><label for="reading">독서</label></p>
+            <p>아이디: <input type="text" name="userid" class="c_id" disabled value="ttt"></p>
+            <p><button disabled class="mybtn1">버튼</button></p>
+            <p>전화번호: <input type="text" name="userphone" class="c_phone"></p>
+            <p><button class="mybtn2">리셋</button></p>
+        </form>
+    </body>
+</html>
